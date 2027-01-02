@@ -16,4 +16,4 @@ concurrency:
 
 jobs:
   typos-reusable:
-    uses: esacteksab/.github/.github/workflows/spelling.yml@2683f6c62a10a403ba8281a0f1fcd632349d750f  # v0.90.1
+    uses: esacteksab/.github/.github/workflows/spelling.yml@34232107a2a61a53ba20f16640a243cf99acd497  # v0.100.0

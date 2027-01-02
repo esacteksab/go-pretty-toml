@@ -25,6 +25,6 @@ permissions:
 
 jobs:
   golangci-reusable:
-    uses: esacteksab/.github/.github/workflows/golangci-lint.yml@2683f6c62a10a403ba8281a0f1fcd632349d750f # v0.90.1
+    uses: esacteksab/.github/.github/workflows/golangci-lint.yml@34232107a2a61a53ba20f16640a243cf99acd497 # v0.100.0
     with:
       golangci-version: v2.15.0
